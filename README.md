@@ -1,1 +1,0 @@
-# shablinskiy.github.io
